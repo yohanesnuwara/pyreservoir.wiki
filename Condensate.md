@@ -1,5 +1,7 @@
 ## Data Input
 
+The advantage of this program is its flexibility if you have incomplete data. 
+
 Table below lists the required inputs for the program to work. 
 
 |Reservoir|`p`|`Bg`|`Bo`|`Np`|`Gp`|`cf`|`cw`|`swi`|`Rs`|`Rv`|`z`|
@@ -7,7 +9,25 @@ Table below lists the required inputs for the program to work.
 |Above dewpoint|all|1,3,6|||all|6,7|6,7|6,7|||2,7|
 |Below dewpoint|all|1,3,6|1,3,6||all|6,7|6,7|6,7|1,3,6|1,3,6|2,7|
 
-The checklist column (✓) means the required input (the program can't run if one of these inputs is unavailable, `NaN`) for all of the plots. The star column (*),  
+If you run the `plot` program, you will get material balance parameters. Five parameters that can be calculated are:
+
+* `Btg` gas expansion factor (RB/scf)
+* `F` reservoir voidage (res bbl)
+* `Efw` formation expansion factor (dimensionless)
+* `Eg` gas expansion factor (dimensionless)
+* `p_z` ratio of pressure to compressibility factor (psia)
+
+What parameters that you can calculate depends on the plot that you are choosing. See table below. 
+
+|Plot|`Btg`|`F`|`Efw`|`Eg`|`p_z`|
+|:--:|:--:|:--:|:--:|:--:|:--:|
+|`plot1`|✓|✓||✓||
+|`plot2`|||||✓|
+|`plot3`|✓|✓||✓||
+|`plot6`|✓|✓|✓|✓||
+|`plot7`|||✓|||
+
+
 
 Required inputs (the blanked columns mean if we have no data on it, program will still run under theoretical assumptions)
 
