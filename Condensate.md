@@ -1,11 +1,15 @@
 ## Data Input
 
-Required inputs (the blanked columns mean if we have no data on it, program will still run under theoretical assumptions)
+Table below lists the required inputs for the program to work. 
 
 |Reservoir|`p`|`Bg`|`Bo`|`Np`|`Gp`|`cf`|`cw`|`swi`|`Rs`|`Rv`|
 |:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
 |Above dewpoint|✓|✓|||✓|*|*|*|||
 |Below dewpoint|✓|✓|✓|✓|✓|*|*|*|✓|✓|
+
+The checklist column (✓) means the required input (the program can't run if one of these inputs is unavailable, `NaN`) for all of the plots. The star column (*),  
+
+Required inputs (the blanked columns mean if we have no data on it, program will still run under theoretical assumptions)
 
 Symbols:
 
