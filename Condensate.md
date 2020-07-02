@@ -2,10 +2,10 @@
 
 Table below lists the required inputs for the program to work. 
 
-|Reservoir|`p`|`Bg`|`Bo`|`Np`|`Gp`|`cf`|`cw`|`swi`|`Rs`|`Rv`|
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-|Above dewpoint|✓|✓|||✓|*|*|*|||
-|Below dewpoint|✓|✓|✓|✓|✓|*|*|*|✓|✓|
+|Reservoir|`p`|`Bg`|`Bo`|`Np`|`Gp`|`cf`|`cw`|`swi`|`Rs`|`Rv`|`z`|
+|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|Above dewpoint|all|1,3,6|||all|6,7|6,7|6,7|||2,7|
+|Below dewpoint|all|1,3,6|1,3,6||all|6,7|6,7|6,7|1,3,6|1,3,6|2,7|
 
 The checklist column (✓) means the required input (the program can't run if one of these inputs is unavailable, `NaN`) for all of the plots. The star column (*),  
 
